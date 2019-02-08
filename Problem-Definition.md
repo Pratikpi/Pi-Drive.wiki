@@ -19,7 +19,7 @@ Sl no.|Questions  | This question helps the designer
 09|What type of display should be used?|  Constraint                                
 10|What would be estimated time of manufacturing?|     Constraint                              
 11|Should game play be 1D/2D?|        Function                          
-12|Should i?|   Function              
+12|Should it save high score?|   Function              
 13|Should it?|    Function                                
 14|Should it support pause and  resume?|     Function
 15|     |    Function
@@ -39,56 +39,61 @@ Sl No.|Observation and from Lit.survey|Requirements
 
 Sl No.| Objective
 -|-
-1.|Touch/button based.
-2.|Cost efficent.
-3.|Entertaining. 
-4.|Maintenance free.
-5.|User friendly. 
+1.|Cost efficient.
+2.|Entertaining. 
+3.|Maintenance free.
+4.|User friendly. 
 
 1.2 Prioritize the identified design objective 
 
  Priority among various objective is set through a technique called Pair-wise Comparison Chart(PCC)
 
-Objectives|Mode|Access|Durability |Total
--|-|-|-|-
-Mode|****|0|0|0
-Access|1|****|0|1
-Durability|1|1|****|2
+Objectives|Cost efficient|Entertainment|Maintenance Free|User Friendly|Total
+-|-|-|-|-|-
+Cost efficient|****|0|1|0|1
+Entertainment|1|****|1|1|3
+Maintenance Free|0|0|****|0|0
+User Friendly|1|0|1|****|2
 
 Rank the objective in order of decreasing value of importance and the list is 
 
-1.Machine should be highly Durable.
+1.Entertainment.
 
-2.Machine should have proper accessibility through verification.
+2.User Friendly.
 
-3.Machine should support both online and offline gaming. 
+3.Cost efficient.
+
+4.Maintenance Free.
+
 
 
 ### Problem Definition 1.1
-
-Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free.</b></u>
 
 Identity Constrains
 
 
-1.Cost of machine should not exceed Rs 4,000
+1. Cost of machine should not exceed Rs 4,000
 
-2.LED or OLED display must be used.
+2. TFT or LCD display must be used.
 
-3. Dimension must be 4 ft * 2 ft *2 ft
+3. Dimension must be 5" X 4"
+
+
 
 ### Problem Definition Version 1.2
 
-Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED.
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT/LCD display.</b></u>
+
 
 Establish Functions
 
-1.Multiplayer support.
+1. Pause and resume.
 
-2.Touch screen operations.
+2. 1D/2D Gaming motion.
 
-3.Support different type of controls.
+3. Save high score.
 
 ### Problem Definition Version 1.3
 
-Design a highly durable game machine which should provide accessibility through verification and support online and offline gaming.Cost should not exceed RS 4,000 and the dimension must be 4 ft * 2 ft *2 ft and display unit must be of LED/ OLED. It should be single or multiplayer machine with touch screen operation and support different type of controls.
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT/LCD display.It should support pause and resume allowing 1D/2D motion and able to store high score.</b></u>
