@@ -6,23 +6,23 @@ Designers:-
 4.  Praveen P Kallapur
 
 
-Sl no.|Questions  | This question helps the designer 
--|-|-
-01|What should the machine do?|    Objective                                  
-02|Should it be touch or button based?|      Objective                               
-03|Display should be monochromatic or multi-color?|    Objective  
-04|What should be source of power supply?|    Objective                                 
-05|Is maintenance required?| Objective                                  
-06|What should be dimensions of gaming machine?|     Constraint                                
-07|What is the max cost of machine?|    Constraint             
-08|How many games should it include?|    Constraint                             
-09|What type of display should be used?|  Constraint                                
-10|What would be estimated time of manufacturing?|     Constraint                              
-11|Should game play be 1D/2D?|        Function                          
-12|Should it save high score?|   Function              
-13|Should it?|    Function                                
-14|Should it support pause and  resume?|     Function
-15|     |    Function
+Sl no.|Questions  |Answers| This question helps the designer 
+-|-|-|-
+01|What should the machine do?|Allow user to play game|    Objective                                  
+02|Should it be touch or button based?|ND|      Objective                               
+03|Display should be monochromatic or multi-color?|ND|   Objective  
+04|What should be source of power supply?|AC/DC|  Objective                                 
+05|Is maintenance required?|No| Objective                                  
+06|What should be dimensions of gaming machine?|5" X 4"|     Constraint                                
+07|What is the max cost of machine?|Rs 4,000|    Constraint             
+08|How many games should it include?|One|    Constraint                             
+09|What type of display should be used?|TFT/LCD| Constraint                                
+10|What would be estimated time of manufacturing?|3-4 Months|     Constraint                              
+11|How should game play be?|1D/2D|        Function                          
+12|Should it save high score?|YES|   Function              
+13|Should it support pause and  resume?|YES|   Function                                
+14|ND|ND|   Function
+15|ND|ND|    Function
 
 ## Obatin the information through basic survey and customer interaction and arrive at requirements
  
