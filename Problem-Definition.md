@@ -21,8 +21,8 @@ Sl no.|Questions  |Answers| This question helps the designer
 11|How should game play be?|1D/2D|        Function                          
 12|Should it save high score?|YES|   Function              
 13|Should it support pause and  resume?|YES|   Function                                
-14|ND|ND|   Function
-15|ND|ND|    Function
+14|ND |ND|   Function
+15|ND  |ND|    Function
 
 ## Obatin the information through basic survey and customer interaction and arrive at requirements
  
