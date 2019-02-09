@@ -8,11 +8,11 @@ Designers:-
 
 Sl no.|Questions  |Answers| This question helps the designer 
 -|-|-|-
-01|What should the machine do?|Allow user to play game|    Objective                                  
+01|What should the machine do?|Entertainment through game play|    Objective                                  
 02|What should be form factor?|Touch or button based|      Objective                               
 03|What type of display should be used?|Monochromatic or multi-color|   Objective  
 04|What should be source of power supply?|AC/DC|  Objective                                 
-05|Is maintenance required?|No| Objective                                  
+05|Is it maintenance free?|YES| Objective                                  
 06|What should be dimensions of gaming machine?|5" X 4"|     Constraint                                
 07|What is the max cost of machine?|Rs 4,000|    Constraint             
 08|How many games should it include?|One|    Constraint                             
