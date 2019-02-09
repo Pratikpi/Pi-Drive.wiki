@@ -1,35 +1,35 @@
 Designers:-
 
-1.  Pooja Doddavannavar
-2.  Purushottam Kumar
-3.  Pratik P Ingale
-4.  Praveen P Kallapur
+1.  Pratik P Ingale. 
+2.  Pooja Doddavannavar.
+3.  Purushottam Kumar.
+4.  Praveen P Kallapur.
 
 
 Sl no.|Questions  |Answers| This question helps the designer 
 -|-|-|-
 01|What should the machine do?|Allow user to play game|    Objective                                  
-02|Should it be touch or button based?|ND|      Objective                               
-03|Display should be monochromatic or multi-color?|ND|   Objective  
+02|What should be form factor?|Touch or button based|      Objective                               
+03|What type of display should be used?|Monochromatic or multi-color|   Objective  
 04|What should be source of power supply?|AC/DC|  Objective                                 
 05|Is maintenance required?|No| Objective                                  
 06|What should be dimensions of gaming machine?|5" X 4"|     Constraint                                
 07|What is the max cost of machine?|Rs 4,000|    Constraint             
 08|How many games should it include?|One|    Constraint                             
-09|What type of display should be used?|TFT/LCD| Constraint                                
+09|What type of display should be used?|TFT / LCD| Constraint                                
 10|What would be estimated time of manufacturing?|3-4 Months|     Constraint                              
 11|How should game play be?|1D/2D|        Function                          
-12|Should it save high score?|YES|   Function              
-13|Should it support pause and  resume?|YES|   Function                                
-14|ND |ND|   Function
-15|ND  |ND|    Function
+12|Does it show score?|YES|   Function              
+13|Should it support pause and resume?|YES|   Function                                
+14|Should it save high score|YES|   Function
+15|Does it have a power button?|No|    Function
 
-## Obatin the information through basic survey and customer interaction and arrive at requirements
+## Obtain the information through basic survey and customer interaction and arrive at requirements
  
 Sl No.|Observation and from Lit.survey|Requirements 
 -|-|-
-1.|Dimensions| 5"X4"
-2.|Display Unit|LCD/TFT 
+1.|Dimensions| 5" X 4"
+2.|Display Unit|LCD / TFT 
 3.|Source of power supply| AC/DC 
 4.|Display Type| Mono/Multi color 
 5.|Cost|3000-4000
@@ -37,7 +37,7 @@ Sl No.|Observation and from Lit.survey|Requirements
 
 1.1 Identity client's objective 
 
-Sl No.| Objective
+Sr No.| Objective
 -|-
 1.|Cost efficient.
 2.|Entertaining. 
@@ -83,17 +83,17 @@ Identity Constrains
 
 ### Problem Definition Version 1.2
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT/LCD display.</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT / LCD display.</b></u>
 
 
 Establish Functions
 
 1. Pause and resume.
 
-2. 1D/2D Gaming motion.
+2. 1D / 2D Gaming motion.
 
 3. Save high score.
 
 ### Problem Definition Version 1.3
 
-<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT/LCD display.It should support pause and resume allowing 1D/2D motion and able to store high score.</b></u>
+<u><b>Build a game machine which is entertaining, user-friendly, cost efficient and maintenance free whose cost should exceed Rs 4,000. Dimension should be 5" X 4" with TFT / LCD display.It should support pause and resume allowing 1D/2D motion and able to store high score.</b></u>
