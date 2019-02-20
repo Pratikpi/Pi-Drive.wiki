@@ -19,3 +19,27 @@ Portability|2|Datum|+|-|--
 (+) Score| |0|22|5|3
 (-) Score| |0|0|9|16
 Total Score| |0|22|-4|-13
+
+# Justification of PUGH Chart
+Design No.|Objective|Score|Justification
+-|-|-|-
+1|Entertainment|D|
+ |User Friendly|D|
+ |Cost|D|
+ |Form Factor|D|
+ |Portability|D|
+2|Entertainment|0|
+ |User Friendly|10|
+ |Cost|4|
+ |Form Factor|6|
+ |Portability|2|
+3|Entertainment|0|
+ |User Friendly||
+ |Cost||
+ |Form Factor||
+ |Portability||
+4|Entertainment|0
+ |User Friendly|
+ |Cost||
+ |Form Factor||
+ |Portability||
